@@ -1,0 +1,39 @@
+.history {
+  box-shadow: 0 0 10px 3px gray;
+  border-radius: 5px;
+  border-collapse: collapse;
+  overflow: hidden;
+  margin: 30px auto;
+}
+
+.history tr {
+  height: 50px;
+  font-size: 16px;
+  text-align: center;
+}
+.history tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.history tr:hover {
+  background-color: #ddd;
+}
+.history tr td:first-child,
+.history tr th:first-child {
+  width: 200px;
+
+  text-align: center;
+  text-transform: capitalize;
+}
+.history td {
+  border: 1px solid #ddd;
+  vertical-align: middle;
+}
+.history th {
+  width: 300px;
+  background: rgb(42, 42, 42);
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  vertical-align: middle;
+  font-size: 16px;
+  border: 1px solid #ddd;
+}

@@ -1,0 +1,11 @@
+.friendList {
+  display: flex;
+  flex-direction: row;
+  /* width: 270px; */
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+
+  text-transform: none;
+  margin: 50px auto;
+}
